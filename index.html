@@ -4,85 +4,141 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kan Canada Trading Corp.</title>
-<meta name="description" content="Kan Canada Trading Corp. is a holding company in Coquitlam, BC. It owns Nurtured by Aanchal and Azai Corp.">
+<meta name="description" content="Kan Canada Trading Corp. is a family holding company in Coquitlam, BC. It owns Nurtured by Aanchal and Azai Corp.">
 <link rel="canonical" href="https://kancanada.com/">
+<meta name="theme-color" content="#1b1310">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#16181d;--muted:#5d6169;--line:#e3e1da;--bg:#fbfaf7;--red:#a3262a}
+:root{--bg:#1b1310;--ink:#f7ecdf;--soft:#cdb9a6;--amber:#ffb14a;--coral:#ff6a45;--line:rgba(247,236,223,.12)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:"Instrument Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
-.wrap{max-width:880px;margin:0 auto;padding:0 24px}
-header{padding:28px 0;border-bottom:1px solid var(--line)}
-.brand{font-weight:600;letter-spacing:-.01em;display:flex;align-items:center;gap:10px}
-.mark{width:14px;height:14px;background:var(--red);display:inline-block}
-.hero{padding-top:88px;padding-bottom:64px}
-h1{font-size:clamp(34px,6vw,56px);line-height:1.05;letter-spacing:-.03em;font-weight:600;max-width:14ch}
-.hero p{margin-top:20px;color:var(--muted);max-width:52ch;font-size:19px}
-section{padding:48px 0;border-top:1px solid var(--line)}
-h2{font-size:15px;font-weight:600;color:var(--red);margin-bottom:24px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}
-h3{font-size:24px;letter-spacing:-.02em;font-weight:600}
-.grid p{color:var(--muted);margin:8px 0 14px}
-a{color:var(--ink);text-underline-offset:3px}
-a:hover{color:var(--red)}
-a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
-.person{display:flex;gap:18px;align-items:flex-start}
-.ini{flex:none;width:56px;height:56px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:600}
-.role{font-size:15px;color:var(--red);font-weight:500}
-footer{padding:40px 0 56px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
-@media(max-width:640px){.grid{grid-template-columns:1fr;gap:32px}.hero{padding-top:56px;padding-bottom:40px}}
+html{background:var(--bg)}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
+#light{position:absolute;inset:0;width:100%;height:100%;display:block}
+.grain{position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:26px 28px}
+.word{font-weight:700;letter-spacing:-.01em;font-size:18px;display:flex;align-items:center;gap:10px}
+.word i{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe2b0,var(--amber) 45%,var(--coral));box-shadow:0 0 18px var(--amber)}
+nav a{font-size:15px;color:var(--soft);text-decoration:none}
+nav a:hover{color:var(--ink)}
+.hero-copy{position:relative;z-index:2;margin-top:auto;padding:0 28px 9vh;max-width:1180px}
+h1{font-size:clamp(46px,9vw,128px);line-height:.92;letter-spacing:-.045em;font-weight:700;max-width:11ch}
+.hero-copy p{margin-top:28px;font-size:clamp(18px,2vw,22px);color:var(--soft);max-width:40ch}
+.hint{position:absolute;z-index:2;right:28px;bottom:9vh;font-size:14px;color:var(--soft);opacity:.7}
+section{padding:120px 0}
+.lead{font-size:clamp(28px,4vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:500;max-width:20ch;margin-bottom:56px}
+.cos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.co{position:relative;display:block;text-decoration:none;padding:40px 36px 36px;border-radius:28px;background:#241a15;overflow:hidden;min-height:340px;isolation:isolate;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.co::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-140px;top:-160px;z-index:-1;filter:blur(10px);opacity:.75;transition:opacity .5s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.co.n::before{background:radial-gradient(circle,#ffcf8a,var(--amber) 35%,transparent 70%)}
+.co.a::before{background:radial-gradient(circle,#ffb09a,var(--coral) 35%,transparent 70%)}
+.co:hover{transform:translateY(-4px)}
+.co:hover::before{opacity:1;transform:scale(1.15)}
+.co h3{font-size:clamp(32px,3.6vw,46px);letter-spacing:-.035em;line-height:1;font-weight:700;margin-top:120px}
+.co p{color:var(--soft);margin-top:14px;max-width:32ch}
+.co span{display:inline-block;margin-top:22px;font-weight:500;border-bottom:1px solid currentColor}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.person{padding:36px;border-radius:28px;border:1px solid var(--line)}
+.orb{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#2a1a10;font-size:20px;margin-bottom:28px}
+.orb.n{background:radial-gradient(circle at 35% 30%,#fff0d6,var(--amber) 55%,#e58a2a);box-shadow:0 0 40px rgba(255,177,74,.35)}
+.orb.a{background:radial-gradient(circle at 35% 30%,#ffe0d6,var(--coral) 55%,#d4482c);box-shadow:0 0 40px rgba(255,106,69,.35)}
+.person h3{font-size:30px;letter-spacing:-.03em;line-height:1.05}
+.role{color:var(--amber);font-size:15px;font-weight:500;margin-top:6px}
+.person p{color:var(--soft);margin:16px 0 20px;max-width:38ch}
+footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--soft);font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:760px){.cos,.people{grid-template-columns:1fr}section{padding:80px 0}.co{min-height:280px}.co h3{margin-top:90px}.hint{display:none}}
+@media(prefers-reduced-motion:reduce){.co,.co::before{transition:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><div class="brand"><span class="mark" aria-hidden="true"></span>Kan Canada Trading Corp.</div></div></header>
-<main>
-<div class="wrap hero">
-<h1>A family holding company from Coquitlam, BC.</h1>
-<p>Kan Canada Trading Corp. owns and supports two businesses: a parenting and wellness brand, and an app studio.</p>
+<header class="hero">
+<canvas id="light" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<nav><div class="word"><i aria-hidden="true"></i>Kan Canada</div><a href="mailto:asoni@kancanada.com">Get in touch</a></nav>
+<div class="hero-copy">
+<h1>Two family businesses, one home.</h1>
+<p>Kan Canada Trading Corp. is a family holding company in Coquitlam, BC. We own a parenting and wellness brand and an app studio.</p>
 </div>
-
+<div class="hint" aria-hidden="true">Move to stir the light</div>
+</header>
+<main>
 <section><div class="wrap">
-<h2>Our companies</h2>
-<div class="grid">
-<div>
+<h2 class="lead">What we hold</h2>
+<div class="cos">
+<a class="co n" href="https://nurturedbyaanchal.com">
 <h3>Nurtured by Aanchal</h3>
 <p>Real life for working moms: motherhood, family, health and fitness, and food, shared by Aanchal Bathija.</p>
-<a href="https://nurturedbyaanchal.com">nurturedbyaanchal.com</a>
-</div>
-<div>
+<span>nurturedbyaanchal.com</span>
+</a>
+<a class="co a" href="https://azai.ca">
 <h3>Azai Corp</h3>
 <p>Builds mobile apps, including VoiceVault for Android.</p>
-<a href="https://azai.ca">azai.ca</a>
-</div>
+<span>azai.ca</span>
+</a>
 </div>
 </div></section>
-
-<section><div class="wrap">
-<h2>Directors</h2>
-<div class="grid">
+<section style="padding-top:0"><div class="wrap">
+<h2 class="lead">The people behind it</h2>
+<div class="people">
 <div class="person">
-<div class="ini" aria-hidden="true">AS</div>
-<div>
+<div class="orb a" aria-hidden="true">AS</div>
 <h3>Anuj Soni</h3>
 <div class="role">Director</div>
 <p>Works across marketing, sales and product. Runs growth and operations for the group, and builds the apps at Azai Corp.</p>
 <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a>
 </div>
-</div>
 <div class="person">
-<div class="ini" aria-hidden="true">AB</div>
-<div>
+<div class="orb n" aria-hidden="true">AB</div>
 <h3>Aanchal Bathija</h3>
 <div class="role">Director</div>
 <p>Creator of Nurtured by Aanchal. A working mom who shares how she balances her career, her family and her health.</p>
 <a href="mailto:aanchal@kancanada.com">aanchal@kancanada.com</a>
 </div>
 </div>
-</div>
 </div></section>
 </main>
-<footer><div class="wrap">Kan Canada Trading Corp. · Coquitlam, British Columbia, Canada · <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div></footer>
+<footer><div class="wrap"><span>Kan Canada Trading Corp. · Coquitlam, British Columbia</span><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div></footer>
+<script>
+(()=>{
+const c=document.getElementById('light'),x=c.getContext('2d');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let W,H,D=Math.min(devicePixelRatio||1,2);
+const lights=[
+ {h:'255,177,74', r:.55, ax:.30, ay:.38, sp:.00021, ph:0},
+ {h:'255,106,69', r:.48, ax:.72, ay:.55, sp:.00017, ph:2.1},
+ {h:'255,214,160',r:.22, ax:.55, ay:.25, sp:.00031, ph:4.2}
+];
+const m={x:.6,y:.4,tx:.6,ty:.4,on:false};
+function size(){W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
+function draw(t){
+ x.globalCompositeOperation='source-over';x.fillStyle='#1b1310';x.fillRect(0,0,W,H);
+ x.globalCompositeOperation='lighter';
+ const S=Math.max(W,H);
+ lights.forEach((l,i)=>{
+  let px=l.ax+Math.sin(t*l.sp+l.ph)*.12, py=l.ay+Math.cos(t*l.sp*1.3+l.ph)*.10;
+  if(i===2){px=m.x;py=m.y}else{px+=(m.x-.5)*.08*(i?1:-1);py+=(m.y-.5)*.06}
+  const g=x.createRadialGradient(px*W,py*H,0,px*W,py*H,l.r*S);
+  g.addColorStop(0,`rgba(${l.h},${i===2?.55:.42})`);g.addColorStop(.35,`rgba(${l.h},.14)`);g.addColorStop(1,`rgba(${l.h},0)`);
+  x.fillStyle=g;x.fillRect(0,0,W,H);
+ });
+ const f=x.createLinearGradient(0,H*.6,0,H);f.addColorStop(0,'rgba(27,19,16,0)');f.addColorStop(1,'rgba(27,19,16,.85)');
+ x.globalCompositeOperation='source-over';x.fillStyle=f;x.fillRect(0,0,W,H);
+}
+function loop(t){
+ m.x+=(m.tx-m.x)*.05;m.y+=(m.ty-m.y)*.05;
+ if(!m.on){m.tx=.55+Math.sin(t*.0003)*.2;m.ty=.35+Math.cos(t*.00023)*.12}
+ draw(t);requestAnimationFrame(loop);
+}
+function move(e){const r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;m.tx=(p.clientX-r.left)/r.width;m.ty=(p.clientY-r.top)/r.height;m.on=true;clearTimeout(move.t);move.t=setTimeout(()=>m.on=false,2500)}
+size();addEventListener('resize',size);
+if(still){draw(0)}else{c.parentElement.addEventListener('pointermove',move);c.parentElement.addEventListener('touchmove',move,{passive:true});requestAnimationFrame(loop)}
+})();
+</script>
 </body>
 </html>
