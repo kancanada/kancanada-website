@@ -4,96 +4,221 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kan Canada Trading Corp.</title>
-<meta name="description" content="Kan Canada Trading Corp. is a family holding company in Coquitlam, BC. It owns Nurtured by Aanchal and Azai Corp.">
+<meta name="description" content="Kan Canada Trading Corp. is a holding company in Coquitlam, BC, since 2020. It owns and grows Nurtured by Aanchal and Azai Corp.">
 <link rel="canonical" href="https://kancanada.com/">
-<meta name="theme-color" content="#1b1310">
+<meta name="theme-color" content="#140e0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#1b1310;--ink:#f7ecdf;--soft:#cdb9a6;--amber:#ffb14a;--coral:#ff6a45;--line:rgba(247,236,223,.12)}
+:root{--bg:#140e0b;--ink:#f8eee2;--soft:#cbb6a2;--amber:#ffb14a;--coral:#ff6a45;--line:rgba(248,238,226,.14);--card:rgba(36,26,21,.55)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{background:var(--bg)}
-body{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:18px;-webkit-font-smoothing:antialiased}
+html{background:var(--bg);scroll-behavior:smooth}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);line-height:1.5;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:4px}
-.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
-#light{position:absolute;inset:0;width:100%;height:100%;display:block}
-.grain{position:absolute;inset:0;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:26px 28px}
-.word{font-weight:700;letter-spacing:-.01em;font-size:18px;display:flex;align-items:center;gap:10px}
-.word i{width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#ffe2b0,var(--amber) 45%,var(--coral));box-shadow:0 0 18px var(--amber)}
-nav a{font-size:15px;color:var(--soft);text-decoration:none}
-nav a:hover{color:var(--ink)}
-.hero-copy{position:relative;z-index:2;margin-top:auto;padding:0 28px 9vh;max-width:1180px}
-h1{font-size:clamp(46px,9vw,128px);line-height:.92;letter-spacing:-.045em;font-weight:700;max-width:11ch}
-.hero-copy p{margin-top:28px;font-size:clamp(18px,2vw,22px);color:var(--soft);max-width:40ch}
-.hint{position:absolute;z-index:2;right:28px;bottom:9vh;font-size:14px;color:var(--soft);opacity:.7}
-section{padding:120px 0}
-.lead{font-size:clamp(28px,4vw,48px);line-height:1.08;letter-spacing:-.03em;font-weight:500;max-width:20ch;margin-bottom:56px}
-.cos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.co{position:relative;display:block;text-decoration:none;padding:40px 36px 36px;border-radius:28px;background:#241a15;overflow:hidden;min-height:340px;isolation:isolate;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
-.co::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-140px;top:-160px;z-index:-1;filter:blur(10px);opacity:.75;transition:opacity .5s,transform .8s cubic-bezier(.2,.7,.2,1)}
-.co.n::before{background:radial-gradient(circle,#ffcf8a,var(--amber) 35%,transparent 70%)}
-.co.a::before{background:radial-gradient(circle,#ffb09a,var(--coral) 35%,transparent 70%)}
-.co:hover{transform:translateY(-4px)}
-.co:hover::before{opacity:1;transform:scale(1.15)}
-.co h3{font-size:clamp(32px,3.6vw,46px);letter-spacing:-.035em;line-height:1;font-weight:700;margin-top:120px}
-.co p{color:var(--soft);margin-top:14px;max-width:32ch}
-.co span{display:inline-block;margin-top:22px;font-weight:500;border-bottom:1px solid currentColor}
-.people{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.person{padding:36px;border-radius:28px;border:1px solid var(--line)}
-.orb{width:72px;height:72px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#2a1a10;font-size:20px;margin-bottom:28px}
-.orb.n{background:radial-gradient(circle at 35% 30%,#fff0d6,var(--amber) 55%,#e58a2a);box-shadow:0 0 40px rgba(255,177,74,.35)}
-.orb.a{background:radial-gradient(circle at 35% 30%,#ffe0d6,var(--coral) 55%,#d4482c);box-shadow:0 0 40px rgba(255,106,69,.35)}
-.person h3{font-size:30px;letter-spacing:-.03em;line-height:1.05}
-.role{color:var(--amber);font-size:15px;font-weight:500;margin-top:6px}
-.person p{color:var(--soft);margin:16px 0 20px;max-width:38ch}
-footer{border-top:1px solid var(--line);padding:40px 0 60px;color:var(--soft);font-size:15px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-@media(max-width:760px){.cos,.people{grid-template-columns:1fr}section{padding:80px 0}.co{min-height:280px}.co h3{margin-top:90px}.hint{display:none}}
-@media(prefers-reduced-motion:reduce){.co,.co::before{transition:none}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:8px}
+#scene{position:fixed;inset:0;width:100vw;height:100vh;z-index:-1;display:block}
+.grain{position:fixed;inset:-50%;z-index:-1;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+
+/* top bar */
+.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:22px 28px;mix-blend-mode:difference}
+.mark{font-weight:800;font-size:18px;letter-spacing:-.02em;text-decoration:none}
+.since{font-size:14px;opacity:.75}
+
+/* pill nav, Off+Brand style */
+.pill{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:30;display:flex;align-items:center;gap:4px;padding:7px 8px 7px 7px;border-radius:999px;background:rgba(40,32,28,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.pill .ball{width:34px;height:34px;border-radius:50%;flex:none;background:radial-gradient(circle at 32% 30%,#ffe7c4,var(--amber) 40%,var(--coral) 75%,#b8341c);box-shadow:inset -4px -6px 10px rgba(120,30,10,.35)}
+.pill a{text-decoration:none;font-size:15px;padding:8px 14px;border-radius:999px;color:var(--soft);white-space:nowrap;transition:background .3s,color .3s}
+.pill a:hover,.pill a.on{background:rgba(248,238,226,.1);color:var(--ink)}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 28px 18vh}
+.hero h1{font-size:clamp(64px,16vw,260px);line-height:.82;letter-spacing:-.06em;font-weight:800}
+.hero h1 span{display:block}
+.hero .sub{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-top:36px;flex-wrap:wrap}
+.hero p{font-size:clamp(19px,2.1vw,26px);max-width:30ch;color:var(--ink)}
+.hint{font-size:14px;color:var(--soft)}
+
+/* big statement */
+.statement{padding:22vh 0}
+.statement p{font-size:clamp(32px,5.4vw,78px);line-height:1.02;letter-spacing:-.04em;font-weight:500;max-width:17ch}
+.statement em{font-style:normal;color:var(--amber)}
+.statement em.c{color:var(--coral)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:34px 24px 30px;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat b{display:block;font-size:clamp(40px,5vw,72px);letter-spacing:-.05em;line-height:1;font-weight:700}
+.stat span{display:block;margin-top:10px;color:var(--soft);font-size:15px;max-width:18ch}
+
+/* brand chapters */
+.brand{padding:22vh 0 14vh;position:relative}
+.kicker{font-size:15px;color:var(--soft);margin-bottom:22px}
+.brand h2{font-size:clamp(56px,11vw,170px);line-height:.85;letter-spacing:-.055em;font-weight:800}
+.brand .intro{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end;margin-top:56px}
+.brand .intro p{font-size:clamp(19px,1.8vw,23px);color:var(--ink);max-width:34ch}
+.go{display:inline-flex;align-items:center;gap:12px;margin-top:26px;text-decoration:none;font-weight:500;padding:14px 22px;border-radius:999px;background:var(--ink);color:#1a120e;transition:transform .3s}
+.go:hover{transform:scale(1.04)}
+.go i{width:10px;height:10px;border-radius:50%;background:var(--coral)}
+.portrait{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:3/4;max-height:620px;justify-self:end;width:100%;max-width:440px;box-shadow:0 30px 80px rgba(255,140,60,.18)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block;transform:scale(1.08);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.portrait.in img{transform:scale(1)}
+
+.work{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:80px}
+.tile{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;padding:28px;border-radius:26px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);text-decoration:none;overflow:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),border-color .4s}
+.tile:hover{transform:translateY(-6px);border-color:rgba(255,177,74,.5)}
+.tile .tag{font-size:14px;color:var(--soft)}
+.tile b{font-size:clamp(46px,4.6vw,68px);letter-spacing:-.05em;line-height:.95;font-weight:700;display:block}
+.tile h3{font-size:24px;letter-spacing:-.02em;line-height:1.1;font-weight:700}
+.tile p{color:var(--soft);font-size:16px;margin-top:8px}
+.tile.wide{grid-column:span 2}
+.tile.glow::after{content:"";position:absolute;width:300px;height:300px;right:-90px;top:-110px;border-radius:50%;background:radial-gradient(circle,rgba(255,177,74,.55),transparent 65%);z-index:-1}
+.tile.glow.c::after{background:radial-gradient(circle,rgba(255,106,69,.55),transparent 65%)}
+.tile{isolation:isolate}
+.collabs{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.collabs span{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:15px}
+
+/* phone graphic for VoiceVault */
+.phone{justify-self:end;width:min(300px,100%);aspect-ratio:9/18.5;border-radius:44px;padding:12px;background:linear-gradient(160deg,#3a2a22,#1c1410);box-shadow:0 40px 90px rgba(255,106,69,.25),inset 0 0 0 1px rgba(255,255,255,.08)}
+.screen{height:100%;border-radius:34px;background:radial-gradient(120% 80% at 50% 0%,#3b1c14,#140e0b 70%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px;overflow:hidden}
+.rec{width:96px;height:96px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc6b3,var(--coral) 45%,#b2321c);box-shadow:0 0 0 14px rgba(255,106,69,.12),0 0 60px rgba(255,106,69,.6);animation:pulse 2.4s ease-in-out infinite}
+.wave{display:flex;align-items:center;gap:5px;height:60px}
+.wave i{width:5px;border-radius:3px;background:var(--ink);opacity:.85;animation:bar 1.2s ease-in-out infinite}
+.screen small{color:var(--soft);font-size:14px}
+@keyframes pulse{50%{box-shadow:0 0 0 24px rgba(255,106,69,.05),0 0 90px rgba(255,106,69,.75)}}
+@keyframes bar{0%,100%{height:12%}50%{height:100%}}
+
+/* people */
+.people{padding:20vh 0 16vh}
+.people h2{font-size:clamp(44px,7vw,104px);letter-spacing:-.05em;line-height:.9;font-weight:800;max-width:12ch}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:64px}
+.person{padding:34px;border-radius:26px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.orb{width:84px;height:84px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#2a1a10;font-size:22px;margin-bottom:30px}
+.orb.n{background:radial-gradient(circle at 32% 28%,#fff1d8,var(--amber) 50%,#d47a22);box-shadow:0 0 50px rgba(255,177,74,.45),inset -5px -7px 12px rgba(120,60,10,.3)}
+.orb.a{background:radial-gradient(circle at 32% 28%,#ffe2d8,var(--coral) 50%,#c23e24);box-shadow:0 0 50px rgba(255,106,69,.45),inset -5px -7px 12px rgba(120,30,10,.3)}
+.person h3{font-size:34px;letter-spacing:-.035em;line-height:1}
+.role{color:var(--amber);font-size:15px;font-weight:500;margin-top:8px}
+.person p{color:var(--soft);margin:18px 0 22px;max-width:38ch}
+
+footer{padding:60px 28px 120px;color:var(--soft);font-size:15px;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line)}
+footer b{display:block;color:var(--ink);font-size:clamp(40px,8vw,120px);letter-spacing:-.06em;line-height:.9;margin-bottom:22px;font-weight:800;width:100%}
+
+/* reveal */
+.r{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.r.in{opacity:1;transform:none}
+
+@media(max-width:860px){
+ .stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}
+ .brand .intro{grid-template-columns:1fr}.portrait,.phone{justify-self:start}
+ .work{grid-template-columns:1fr}.tile.wide{grid-column:auto}
+ .duo{grid-template-columns:1fr}
+ .pill a.hide-s{display:none}
+ .hint{display:none}
+}
+@media(prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}.rec,.wave i{animation:none}.portrait img{transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="hero">
-<canvas id="light" aria-hidden="true"></canvas>
+<canvas id="scene" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
-<nav><div class="word"><i aria-hidden="true"></i>Kan Canada</div><a href="mailto:asoni@kancanada.com">Get in touch</a></nav>
-<div class="hero-copy">
-<h1>Two family businesses, one home.</h1>
-<p>Kan Canada Trading Corp. is a family holding company in Coquitlam, BC. We own a parenting and wellness brand and an app studio.</p>
+
+<header class="top"><a class="mark" href="#top">Kan Canada</a><span class="since">Coquitlam, BC · Since 2020</span></header>
+
+<nav class="pill" aria-label="Sections">
+<span class="ball" aria-hidden="true"></span>
+<a href="#top" class="hide-s">Home</a>
+<a href="#nurtured">Nurtured</a>
+<a href="#azai">Azai</a>
+<a href="#people">People</a>
+</nav>
+
+<main id="top">
+<section class="hero" data-scene="0">
+<h1><span>Kan</span><span>Canada</span></h1>
+<div class="sub">
+<p>A holding company that builds brands people come back to.</p>
+<span class="hint">Move your cursor to play with the light</span>
 </div>
-<div class="hint" aria-hidden="true">Move to stir the light</div>
-</header>
-<main>
-<section><div class="wrap">
-<h2 class="lead">What we hold</h2>
-<div class="cos">
-<a class="co n" href="https://nurturedbyaanchal.com">
-<h3>Nurtured by Aanchal</h3>
-<p>Real life for working moms: motherhood, family, health and fitness, and food, shared by Aanchal Bathija.</p>
-<span>nurturedbyaanchal.com</span>
+</section>
+
+<section class="statement wrap" data-scene="0">
+<p class="r">Since 2020, we've grown two brands from Coquitlam: <em>Nurtured by Aanchal</em>, a voice for working moms, and <em class="c">Azai Corp</em>, an app studio.</p>
+</section>
+
+<div class="wrap r">
+<div class="stats">
+<div class="stat"><b>2020</b><span>Incorporated in Canada</span></div>
+<div class="stat"><b>2</b><span>Brands we own and grow</span></div>
+<div class="stat"><b>174K</b><span>Views on one Nurtured by Aanchal reel</span></div>
+<div class="stat"><b>1</b><span>App live on Google Play</span></div>
+</div>
+</div>
+
+<section class="brand" id="nurtured" data-scene="1"><div class="wrap">
+<div class="kicker r">Brand 01</div>
+<h2 class="r">Nurtured<br>by Aanchal</h2>
+<div class="intro">
+<div class="r">
+<p>Aanchal Bathija shares real life as a working mom in Metro Vancouver: motherhood, marriage, family, health and fitness, and food. Brands hire her to make videos moms actually stop scrolling for.</p>
+<a class="go" href="https://nurturedbyaanchal.com"><i aria-hidden="true"></i>Visit nurturedbyaanchal.com</a>
+</div>
+<div class="portrait r"><img src="img/aanchal-hero.jpg" alt="Aanchal Bathija smiling under a tunnel of winter lights" loading="lazy"></div>
+</div>
+
+<div class="work">
+<a class="tile glow wide r" href="https://www.instagram.com/reel/DahF_vBMJ8L/">
+<span class="tag">Paid partnership</span>
+<div><h3>Avee Health</h3><p>A UGC video Aanchal scripted, shot and edited. Avee Health posted it and ran it as a paid ad.</p></div>
 </a>
-<a class="co a" href="https://azai.ca">
-<h3>Azai Corp</h3>
-<p>Builds mobile apps, including VoiceVault for Android.</p>
-<span>azai.ca</span>
+<a class="tile r" href="https://www.instagram.com/nurturedbyaanchal/">
+<span class="tag">Top reel</span>
+<div><b>174K</b><p>views on "Real empowerment"</p></div>
+</a>
+<a class="tile r" href="https://www.instagram.com/nurturedbyaanchal/">
+<span class="tag">Top reel</span>
+<div><b>139K</b><p>views on "Log kya kahenge"</p></div>
+</a>
+<div class="tile r">
+<span class="tag">Brand collabs</span>
+<div><h3>Paid work with</h3><div class="collabs"><span>Avee Health</span><span>Sprout Moms</span><span>Upyogaa</span></div></div>
+</div>
+<a class="tile glow r" href="https://nurturedbyaanchal.com/news/outdoor-activities-for-kids-vancouver/">
+<span class="tag">On the website</span>
+<div><h3>Local family guides</h3><p>Weekly guides for Lower Mainland families, from Christmas markets to outdoor spots for kids.</p></div>
 </a>
 </div>
 </div></section>
-<section style="padding-top:0"><div class="wrap">
-<h2 class="lead">The people behind it</h2>
-<div class="people">
-<div class="person">
+
+<section class="brand" id="azai" data-scene="2"><div class="wrap">
+<div class="kicker r">Brand 02</div>
+<h2 class="r">Azai<br>Corp</h2>
+<div class="intro">
+<div class="r">
+<p>Azai Corp builds mobile apps. Its first, VoiceVault, records a conversation on your phone so you can replay exactly what was said later.</p>
+<a class="go" href="https://play.google.com/store/apps/details?id=com.azai.voicevault"><i aria-hidden="true"></i>Get VoiceVault on Google Play</a>
+<p style="margin-top:18px;font-size:16px;color:var(--soft)">More at <a href="https://azai.ca">azai.ca</a></p>
+</div>
+<div class="phone r" aria-hidden="true"><div class="screen">
+<div class="rec"></div>
+<div class="wave"><i style="animation-delay:-.1s"></i><i style="animation-delay:-.5s"></i><i style="animation-delay:-.3s"></i><i style="animation-delay:-.8s"></i><i style="animation-delay:-.2s"></i><i style="animation-delay:-.6s"></i><i style="animation-delay:-.4s"></i><i style="animation-delay:-.9s"></i><i style="animation-delay:-.15s"></i><i style="animation-delay:-.7s"></i><i style="animation-delay:-.35s"></i></div>
+<small>VoiceVault</small>
+</div></div>
+</div>
+</div></section>
+
+<section class="people" id="people" data-scene="3"><div class="wrap">
+<h2 class="r">The people behind it</h2>
+<div class="duo">
+<div class="person r">
 <div class="orb a" aria-hidden="true">AS</div>
 <h3>Anuj Soni</h3>
 <div class="role">Director</div>
 <p>Works across marketing, sales and product. Runs growth and operations for the group, and builds the apps at Azai Corp.</p>
 <a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a>
 </div>
-<div class="person">
+<div class="person r">
 <div class="orb n" aria-hidden="true">AB</div>
 <h3>Aanchal Bathija</h3>
 <div class="role">Director</div>
@@ -103,41 +228,98 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div>
 </div></section>
 </main>
-<footer><div class="wrap"><span>Kan Canada Trading Corp. · Coquitlam, British Columbia</span><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div></footer>
+
+<footer data-scene="0"><b>Kan Canada</b><span>Kan Canada Trading Corp. · Coquitlam, British Columbia</span><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></footer>
+
 <script>
 (()=>{
-const c=document.getElementById('light'),x=c.getContext('2d');
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let W,H,D=Math.min(devicePixelRatio||1,2);
-const lights=[
- {h:'255,177,74', r:.55, ax:.30, ay:.38, sp:.00021, ph:0},
- {h:'255,106,69', r:.48, ax:.72, ay:.55, sp:.00017, ph:2.1},
- {h:'255,214,160',r:.22, ax:.55, ay:.25, sp:.00031, ph:4.2}
+const cv=document.getElementById('scene');
+const gl=cv.getContext('webgl',{premultipliedAlpha:false,antialias:false});
+const D=Math.min(devicePixelRatio||1,1.5);
+const mouse={x:.62,y:.42,tx:.62,ty:.42,act:0};
+let scene=0,mix=[1,0,0,0],tmix=[1,0,0,0],scrollY=0;
+
+// palettes per section: [lightA, lightB, cursor]
+const P=[
+ [[1,.69,.29],[1,.42,.27],[1,.86,.65]],
+ [[1,.72,.32],[1,.82,.55],[1,.9,.7]],
+ [[1,.42,.27],[.95,.3,.35],[1,.75,.65]],
+ [[1,.6,.3],[1,.45,.3],[1,.85,.7]]
 ];
-const m={x:.6,y:.4,tx:.6,ty:.4,on:false};
-function size(){W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;x.setTransform(D,0,0,D,0,0)}
-function draw(t){
- x.globalCompositeOperation='source-over';x.fillStyle='#1b1310';x.fillRect(0,0,W,H);
- x.globalCompositeOperation='lighter';
- const S=Math.max(W,H);
- lights.forEach((l,i)=>{
-  let px=l.ax+Math.sin(t*l.sp+l.ph)*.12, py=l.ay+Math.cos(t*l.sp*1.3+l.ph)*.10;
-  if(i===2){px=m.x;py=m.y}else{px+=(m.x-.5)*.08*(i?1:-1);py+=(m.y-.5)*.06}
-  const g=x.createRadialGradient(px*W,py*H,0,px*W,py*H,l.r*S);
-  g.addColorStop(0,`rgba(${l.h},${i===2?.55:.42})`);g.addColorStop(.35,`rgba(${l.h},.14)`);g.addColorStop(1,`rgba(${l.h},0)`);
-  x.fillStyle=g;x.fillRect(0,0,W,H);
- });
- const f=x.createLinearGradient(0,H*.6,0,H);f.addColorStop(0,'rgba(27,19,16,0)');f.addColorStop(1,'rgba(27,19,16,.85)');
- x.globalCompositeOperation='source-over';x.fillStyle=f;x.fillRect(0,0,W,H);
+
+function onMove(e){const p=e.touches?e.touches[0]:e;mouse.tx=p.clientX/innerWidth;mouse.ty=p.clientY/innerHeight;mouse.act=1}
+addEventListener('pointermove',onMove);addEventListener('touchmove',onMove,{passive:true});
+addEventListener('scroll',()=>{scrollY=scrollY0()},{passive:true});
+function scrollY0(){return window.scrollY}
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=+e.target.dataset.scene;tmix=[0,0,0,0];tmix[s]=1;document.querySelectorAll('.pill a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(e.target.id||'top')))}}),{threshold:.35});
+document.querySelectorAll('[data-scene]').forEach(s=>io.observe(s));
+const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.r,.portrait').forEach(el=>rv.observe(el));
+
+function col(i){let c=[0,0,0];for(let s=0;s<4;s++)for(let k=0;k<3;k++)c[k]+=P[s][i][k]*mix[s];return c}
+
+if(!gl){ // 2D fallback
+ const x=cv.getContext('2d');
+ const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();addEventListener('resize',size);
+ const draw=t=>{x.fillStyle='#140e0b';x.fillRect(0,0,cv.width,cv.height);x.globalCompositeOperation='lighter';
+  [[.3,.4,0],[.72,.58,1],[mouse.x,mouse.y,2]].forEach(([px,py,i])=>{const c=col(i).map(v=>v*255|0),g=x.createRadialGradient(px*cv.width,py*cv.height,0,px*cv.width,py*cv.height,cv.width*.45);g.addColorStop(0,`rgba(${c},.45)`);g.addColorStop(1,`rgba(${c},0)`);x.fillStyle=g;x.fillRect(0,0,cv.width,cv.height)});
+  x.globalCompositeOperation='source-over'};
+ const loop=t=>{mouse.x+=(mouse.tx-mouse.x)*.06;mouse.y+=(mouse.ty-mouse.y)*.06;for(let i=0;i<4;i++)mix[i]+=(tmix[i]-mix[i])*.04;draw(t);if(!still)requestAnimationFrame(loop)};
+ requestAnimationFrame(loop);return;
 }
-function loop(t){
- m.x+=(m.tx-m.x)*.05;m.y+=(m.ty-m.y)*.05;
- if(!m.on){m.tx=.55+Math.sin(t*.0003)*.2;m.ty=.35+Math.cos(t*.00023)*.12}
- draw(t);requestAnimationFrame(loop);
-}
-function move(e){const r=c.getBoundingClientRect(),p=e.touches?e.touches[0]:e;m.tx=(p.clientX-r.left)/r.width;m.ty=(p.clientY-r.top)/r.height;m.on=true;clearTimeout(move.t);move.t=setTimeout(()=>m.on=false,2500)}
+
+const vs=`attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}`;
+const fs=`precision highp float;
+uniform vec2 r;uniform float t;uniform vec2 m;uniform vec3 ca,cb,cc;uniform float sc;
+float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+float orb(vec2 uv,vec2 c,float rad){float d=length(uv-c);return rad*rad/(d*d+rad*rad*.35);}
+void main(){
+ vec2 uv=gl_FragCoord.xy/r.y; float ar=r.x/r.y;
+ vec2 mm=vec2(m.x*ar,1.-m.y);
+ float k=sc*.0006;
+ vec2 a=vec2(ar*(.28+.08*sin(t*.21+k)) , .58+.12*cos(t*.17+k*1.3));
+ vec2 b=vec2(ar*(.74+.07*cos(t*.19-k)) , .36+.10*sin(t*.23+k));
+ a+= (mm-a)*.06; b+=(mm-b)*.04;
+ // soft light occlusion: a dark disc drifting between lights, like Akari's blockers
+ vec2 o=vec2(ar*.5+.25*sin(t*.11),.5+.18*cos(t*.13));
+ float occ=smoothstep(.05,.22,length(uv-o));
+ float la=orb(uv,a,.22), lb=orb(uv,b,.19), lc=orb(uv,mm,.10);
+ // light bends around the blocker
+ vec3 c=ca*la*mix(.55,1.,occ)+cb*lb*mix(.55,1.,occ)+cc*lc*1.3;
+ // god-ray streaks from the cursor light
+ vec2 dir=uv-mm; float ang=atan(dir.y,dir.x);
+ float rays=pow(.5+.5*sin(ang*9.+t*.4),6.)*.08/(length(dir)+.25);
+ c+=cc*rays;
+ c=c/(1.+c*.85);              // tonemap
+ c=pow(c,vec3(.95));
+ vec3 bg=vec3(.078,.055,.043);
+ c=bg+c*.92;
+ c*=1.-.35*pow(length(gl_FragCoord.xy/r-.5)*1.3,2.);
+ c+=(h(gl_FragCoord.xy+t)-.5)/255.;
+ gl_FragColor=vec4(c,1.);
+}`;
+function sh(tp,s){const o=gl.createShader(tp);gl.shaderSource(o,s);gl.compileShader(o);return o}
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr);
+const bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
+const lp=gl.getAttribLocation(pr,'p');gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);
+const U=n=>gl.getUniformLocation(pr,n);const ur=U('r'),ut=U('t'),um=U('m'),ua=U('ca'),ub=U('cb'),uc=U('cc'),us=U('sc');
+function size(){cv.width=innerWidth*D;cv.height=innerHeight*D;gl.viewport(0,0,cv.width,cv.height)}
 size();addEventListener('resize',size);
-if(still){draw(0)}else{c.parentElement.addEventListener('pointermove',move);c.parentElement.addEventListener('touchmove',move,{passive:true});requestAnimationFrame(loop)}
+let last=0;
+function frame(now){
+ const t=now/1000;
+ if(!mouse.act||now-last>3000){}
+ if(!mouse.act){mouse.tx=.6+Math.sin(t*.35)*.18;mouse.ty=.42+Math.cos(t*.27)*.14}
+ mouse.x+=(mouse.tx-mouse.x)*.06;mouse.y+=(mouse.ty-mouse.y)*.06;
+ for(let i=0;i<4;i++)mix[i]+=(tmix[i]-mix[i])*.035;
+ gl.uniform2f(ur,cv.width,cv.height);gl.uniform1f(ut,t);gl.uniform2f(um,mouse.x,mouse.y);gl.uniform1f(us,scrollY);
+ gl.uniform3fv(ua,col(0));gl.uniform3fv(ub,col(1));gl.uniform3fv(uc,col(2));
+ gl.drawArrays(gl.TRIANGLES,0,3);
+ if(!still)requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
 })();
 </script>
 </body>
