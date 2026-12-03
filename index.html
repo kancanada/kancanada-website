@@ -132,7 +132,7 @@ a:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:
 .people .grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .pframe{border-radius:30px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 50px 100px rgba(0,0,0,.5)}
 .pframe img{width:100%;height:118%;object-fit:cover;object-position:50% 80%;will-change:transform}
-.people h2{font-size:clamp(48px,7vw,112px);letter-spacing:-.035em;line-height:.9;font-weight:800;margin-bottom:36px}
+.people h2{font-size:clamp(40px,5vw,80px);letter-spacing:-.035em;line-height:.9;font-weight:800;margin-bottom:36px}
 .duo{display:grid;gap:16px}
 .person{padding:26px 0;border-top:1px solid var(--line)}
 .person h3{font-size:32px;letter-spacing:-.03em;line-height:1}
@@ -159,61 +159,55 @@ footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;m
  .top nav .hide-s{display:none}
 }
 @media(prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none}.manifesto .w{opacity:1}}
+.hero h1{font-size:clamp(52px,6.4vw,112px);line-height:.92;letter-spacing:-.035em;font-weight:800;max-width:9.5ch}
+.chapter .tag{font-size:17px;font-weight:700;color:var(--amber);margin-bottom:16px}
+.chapter.az .tag{color:var(--coral)}
+.chapter h2{font-size:clamp(44px,7.4vw,118px)!important;line-height:.95!important;max-width:13ch}
+.chapter .sub{margin-top:30px;font-size:clamp(19px,1.9vw,25px);max-width:38ch;line-height:1.4}
+.azai-foot{text-align:center}
+.nurt{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center;padding-top:4vh}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.reels .reel{height:auto;aspect-ratio:9/16;border-radius:18px}
+.reels .reel span{font-size:15px;left:12px;right:12px;bottom:12px}
+.proof .wins b{font-size:clamp(40px,4.4vw,64px)}
+.proof .paid{margin:26px 0 8px;font-size:19px;line-height:1.45;max-width:36ch}
+.proof .paid a{color:var(--amber)}
+.cta{padding-top:22vh;padding-bottom:8vh}
+.cta h2{font-size:clamp(40px,6vw,92px);letter-spacing:-.035em;line-height:.95;font-weight:800;max-width:14ch}
+.cta p{margin-top:22px;font-size:clamp(18px,1.8vw,23px);max-width:40ch;color:#e2d2c2}
+@media(max-width:900px){
+ .nurt{grid-template-columns:1fr;gap:28px}
+ .reels{grid-template-columns:1fr 1fr;gap:10px}
+ .hero-type{bottom:12vh}
+ .hero h1{font-size:clamp(46px,13vw,72px)}
+ .chapter{padding-top:16vh}
+ .manifesto{padding-top:18vh;padding-bottom:10vh}
+}
 </style>
 </head>
 <body>
 <canvas id="scene" aria-hidden="true"></canvas>
 <div class="grain" aria-hidden="true"></div>
 <header class="top" id="topbar"><a class="brandmark" href="#top"><b>Kan Canada</b><small>Trading Corp.</small></a><nav aria-label="Contact"><a href="mailto:asoni@kancanada.com">Contact</a></nav></header>
-<nav class="pill" aria-label="Sections"><span class="ball" aria-hidden="true"></span><a href="#nurtured">Nurtured</a><a href="#azai">Azai</a><a href="#people">People</a></nav>
+<nav class="pill" aria-label="Sections"><span class="ball" aria-hidden="true"></span><a href="#azai">Azai</a><a href="#nurtured">Nurtured</a><a href="#people">People</a></nav>
 
 <main id="top">
 <section class="hero" data-scene="0">
- <div class="stage" id="stage" aria-hidden="true"><div class="card" style="--i:-2"><img src="img/apps/kakeibo.jpg" alt=""></div><div class="card" style="--i:-1"><img src="img/a/DYa-MPeMxN0.jpg" alt=""></div><div class="card" style="--i:0"><img src="img/a/DYisdRJMqNF.jpg" alt=""></div><div class="card" style="--i:1"><img src="img/apps/voicevault.jpg" alt=""></div><div class="card" style="--i:2"><img src="img/apps/egg.jpg" alt=""></div></div>
+ <div class="stage" id="stage" aria-hidden="true"><div class="card" style="--i:-2"><img src="img/apps/kakeibo.jpg" alt=""></div><div class="card" style="--i:-1"><img src="img/a/DYa-MPeMxN0.jpg" alt=""></div><div class="card" style="--i:0"><img src="img/apps/voicevault.jpg" alt=""></div><div class="card" style="--i:1"><img src="img/a/DYisdRJMqNF.jpg" alt=""></div><div class="card" style="--i:2"><img src="img/apps/egg.jpg" alt=""></div></div>
  <div class="hero-type">
-  <h1><span>Kan</span><span>Canada</span></h1>
-  <p>The company behind Azai Corp's apps and Nurtured by Aanchal.</p>
+  <h1><span>We build the</span><span>honest version.</span></h1>
+  <p>Kan Canada is the company behind Azai's apps and Nurtured by Aanchal. Two brands, one rule.</p>
  </div>
 </section>
 
 <section class="manifesto wrap" data-scene="0">
- <p id="mf">Nine apps on Android. A video brand that brands pay to work with. Two brands, built and run in-house.</p>
-</section>
-
-
-
-<section class="chapter wrap" id="nurtured" data-scene="1">
- <h2>Nurtured<br>by Aanchal</h2>
-</section>
-
-<section class="hscroll" id="strip" data-scene="1">
- <div class="stick"><div class="track">
-  <div class="panel story">
-   <p class="lead2">Short-form video for working moms, on Instagram and YouTube. Brands pay it to reach them.</p>
-   <ul class="wins">
-    <li><b>174K</b><span>views on "Real empowerment"</span></li>
-    <li><b>139K</b><span>views on "Log kya kahenge"</span></li>
-    <li><b>62K</b><span>views on "Is marriage really patriarchal?"</span></li>
-    <li><b>60K</b><span>views on a YouTube Short about Indian parenting</span></li>
-   </ul>
-  </div>
-  <a class="panel reel" href="https://www.instagram.com/reel/DYisdRJMqNF/"><img src="img/a/DYisdRJMqNF.jpg" alt="Aanchal in her reel"><span>A postpartum woman needs her mother<small>Step back, sasuma. Not out, just back.</small></span></a>
-  <a class="panel reel" href="https://www.instagram.com/reel/DYa-MPeMxN0/"><img src="img/a/DYa-MPeMxN0.jpg" alt="Aanchal in her reel"><span>Everyone saw the baby. Nobody saw the mom.<small>What new moms hear after "pehla pota hai".</small></span></a>
-  <a class="panel reel" href="https://www.instagram.com/reel/DV6TkXEDF7R/"><img src="img/a/DV6TkXEDF7R.jpg" alt="Aanchal in her reel"><span>That one good day a month<small>When your hormones, your hair and your makeup all cooperate.</small></span></a>
-  <a class="panel reel" href="https://www.instagram.com/reel/DevO3AysJOF/"><img src="img/a/DevO3AysJOF.jpg" alt="Aanchal in her reel"><span>Our mothers fought for stability<small>We fought for identity.</small></span></a>
-  <div class="panel collab">
-   <h3>Paid brand partnerships</h3>
-   <a href="https://www.instagram.com/reel/DahF_vBMJ8L/"><b>Avee Health</b><span>UGC video, run as a paid ad</span></a>
-   <a href="https://youtube.com/shorts/eVKeSiIo-pg"><b>Sprout Moms</b><span>Toddler snacks</span></a>
-   <a href="https://www.instagram.com/reel/DYlRPyHMDeB/"><b>Upyogaa</b><span>Wellness</span></a>
-  </div>
-  <div class="panel endcap"><p>Avee Health liked her video enough to run it as a paid ad.</p><a class="btn" href="https://nurturedbyaanchal.com">nurturedbyaanchal.com</a></div>
- </div></div>
+ <p id="mf">Most apps are built to keep you hooked. Most creators sell a life nobody lives. We build the other kind.</p>
 </section>
 
 <section class="chapter wrap az" id="azai" data-scene="2">
- <h2>Azai Corp</h2>
- <p style="margin-top:34px;font-size:clamp(20px,2vw,26px);max-width:34ch">Software for people who want their tools to work. Nine apps, each doing one job well, eight of them published on Google Play under the Kan Canada name. No dark patterns, and if we charge, we charge once.</p>
+ <p class="tag">Azai Corp</p>
+ <h2>Apps that do one job, then leave you alone.</h2>
+ <p class="sub">Nine apps, eight of them on Google Play under the Kan Canada name. No dark patterns. If we charge, we charge once.</p>
 </section>
 
 <section class="apps" id="apps" data-scene="2" style="height:calc(9 * 70svh + 100svh)">
@@ -224,16 +218,45 @@ footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;m
   <div class="counter" id="ct"></div>
  </div>
 </section>
+<div class="wrap azai-foot"><a class="btn" href="https://azai.ca">See all nine at azai.ca</a></div>
 
-<div class="wrap azai-foot"><p>Every one of them gets used at home first. <a href="https://azai.ca" style="color:var(--coral)">See them all at azai.ca</a></p></div>
+<section class="chapter wrap" id="nurtured" data-scene="1">
+ <p class="tag">Nurtured by Aanchal</p>
+ <h2>Motherhood, without the filter.</h2>
+ <p class="sub">Short videos where Aanchal Bathija says out loud what working moms in their 30s are thinking: the guilt, the in-laws, marriage, getting their health back. Women watch, share and argue back.</p>
+</section>
+
+<section class="wrap nurt" data-scene="1">
+ <div class="reels">
+  <a class="reel" href="https://www.instagram.com/reel/DYisdRJMqNF/"><img src="img/a/DYisdRJMqNF.jpg" alt="Reel: A postpartum woman needs her mother" loading="lazy"><span>A postpartum woman needs her mother</span></a>
+  <a class="reel" href="https://www.instagram.com/reel/DYa-MPeMxN0/"><img src="img/a/DYa-MPeMxN0.jpg" alt="Reel: Everyone saw the baby, nobody saw the mom" loading="lazy"><span>Everyone saw the baby. Nobody saw the mom.</span></a>
+  <a class="reel" href="https://www.instagram.com/reel/DV6TkXEDF7R/"><img src="img/a/DV6TkXEDF7R.jpg" alt="Reel: That one good day a month" loading="lazy"><span>That one good day a month</span></a>
+  <a class="reel" href="https://www.instagram.com/reel/DevO3AysJOF/"><img src="img/a/DevO3AysJOF.jpg" alt="Reel: Our mothers fought for stability" loading="lazy"><span>Our mothers fought for stability</span></a>
+ </div>
+ <div class="proof">
+  <ul class="wins">
+   <li><b>174K</b><span>views on "Real empowerment"</span></li>
+   <li><b>139K</b><span>views on "Log kya kahenge"</span></li>
+   <li><b>62K</b><span>views on "Is marriage really patriarchal?"</span></li>
+  </ul>
+  <p class="paid">Brands pay for that trust. <a href="https://www.instagram.com/reel/DahF_vBMJ8L/">Avee Health</a> ran her video as a paid ad, and <a href="https://youtube.com/shorts/eVKeSiIo-pg">Sprout Moms</a> and <a href="https://www.instagram.com/reel/DYlRPyHMDeB/">Upyogaa</a> have paid her to make theirs.</p>
+  <a class="btn" href="https://nurturedbyaanchal.com">Visit nurturedbyaanchal.com</a>
+ </div>
+</section>
 
 <section class="people" id="people" data-scene="3"><div class="wrap grid">
- <h2>The people<br>behind it</h2>
+ <h2>Two people.<br>Both brands.</h2>
  <div class="duo">
-  <div class="person"><h3>Anuj Soni</h3><div class="role">Director</div><p>Works across marketing, sales and product. Builds Azai Corp's apps and runs growth for both brands.</p><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div>
-  <div class="person"><h3>Aanchal Bathija</h3><div class="role">Director</div><p>Creator of Nurtured by Aanchal. Leads its content and brand partnerships.</p><a href="mailto:aanchal@kancanada.com">aanchal@kancanada.com</a></div>
+  <div class="person"><h3>Anuj Soni</h3><div class="role">Director</div><p>Builds Azai's apps and runs growth for both brands. Background in marketing, sales and product.</p><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div>
+  <div class="person"><h3>Aanchal Bathija</h3><div class="role">Director</div><p>The voice of Nurtured by Aanchal. Leads its content and brand partnerships.</p><a href="mailto:aanchal@kancanada.com">aanchal@kancanada.com</a></div>
  </div>
 </div></section>
+
+<section class="cta wrap" data-scene="0">
+ <h2>Writing a story, or want to build with us?</h2>
+ <p>If you cover honest software or real motherhood, or you want to work on what we make, write to us.</p>
+ <a class="btn" href="mailto:asoni@kancanada.com">Email Anuj</a>
+</section>
 </main>
 
 <footer data-scene="0">
@@ -281,15 +304,13 @@ const words=[...mf.querySelectorAll('.w')];
 const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.r').forEach(el=>rv.observe(el));
 let tmix=[1,0,0,0],mix=[1,0,0,0];
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=+e.target.dataset.scene;tmix=[0,0,0,0];tmix[s]=1;const id=e.target.id==='strip'?'nurtured':e.target.id==='apps'?'azai':e.target.id;document.querySelectorAll('.pill a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{threshold:.3});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const s=+e.target.dataset.scene;tmix=[0,0,0,0];tmix[s]=1;const id=e.target.classList.contains('nurt')?'nurtured':e.target.id==='apps'?'azai':e.target.id;document.querySelectorAll('.pill a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{threshold:.3});
 document.querySelectorAll('[data-scene]').forEach(s=>io.observe(s));
-const strip=document.getElementById('strip'),track=strip.querySelector('.track'),stage=document.getElementById('stage'),topbar=document.getElementById('topbar');
-function layout(){strip.style.height=(track.scrollWidth-innerWidth+innerHeight)+'px';onScroll()}
+const stage=document.getElementById('stage'),topbar=document.getElementById('topbar');
+function layout(){onScroll()}
 const mouse={x:.62,y:.42,tx:.62,ty:.42,act:false};
 function onScroll(){
  const vh=innerHeight;
- const sr=strip.getBoundingClientRect(),max=track.scrollWidth-innerWidth;
- const p=Math.min(1,Math.max(0,-sr.top/Math.max(1,sr.height-vh)));track.style.transform=`translate3d(${-p*max}px,0,0)`;
  const ar=appsEl.getBoundingClientRect(),ap=Math.min(.999,Math.max(0,-ar.top/(ar.height-vh)));showApp(Math.floor(ap*APPS.length));
  const mr=mf.getBoundingClientRect(),mp=Math.min(1,Math.max(0,(vh*.85-mr.top)/(mr.height+vh*.35)));const n=still?words.length:Math.round(mp*words.length);words.forEach((w,i)=>w.classList.toggle('lit',i<n));
  
