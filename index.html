@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Kan Canada Trading Corp.</title>
-<meta name="description" content="Kan Canada Trading Corp. is the company behind Azai Corp's apps and Nurtured by Aanchal.">
+<title>Kan Canada Trading Corp. | Azai Corp apps and Nurtured by Aanchal</title>
+<meta name="description" content="A British Columbia company that runs two brands: Azai Corp, nine Android apps, and Nurtured by Aanchal, short videos for working moms.">
 <link rel="canonical" href="https://kancanada.com/">
 <meta name="theme-color" content="#140e0b">
 <meta property="og:title" content="Kan Canada Trading Corp.">
-<meta property="og:description" content="The company behind Azai Corp's apps and Nurtured by Aanchal.">
+<meta property="og:description" content="A British Columbia company that runs two brands: Azai Corp, nine Android apps, and Nurtured by Aanchal, short videos for working moms.">
 <meta property="og:image" content="https://kancanada.com/img/apps/voicevault.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,700;12..96,800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#140e0b;--ink:#f8eee2;--soft:#c9b39f;--amber:#ffb14a;--coral:#ff6a45;--line:rgba(248,238,226,.14);--card:rgba(38,27,21,.6)}
+:root{--bg:#0b0706;--ink:#f8eee2;--soft:#c9b39f;--amber:#ffb14a;--coral:#ff6a45;--line:rgba(248,238,226,.14);--card:rgba(38,27,21,.6)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg)}
 body{font-family:"Bricolage Grotesque",system-ui,sans-serif;color:var(--ink);line-height:1.5;font-size:18px;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -160,7 +160,7 @@ footer .row{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;m
 
 /* QC fixes */
 h1,h2,.sub,.hero p,.cta p{text-wrap:balance}
-p,.role,.wins span,.win em,.person p{text-shadow:0 1px 14px rgba(20,14,11,.65)}
+p{text-wrap:pretty}
 .app-copy{position:relative;z-index:2}
 .screen img.contain{object-fit:contain;background:#0c0908}
 .wins3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -175,7 +175,7 @@ p,.role,.wins span,.win em,.person p{text-shadow:0 1px 14px rgba(20,14,11,.65)}
 .nurt .paid a{color:var(--amber)}
 .nurt .more{font-size:17px;font-weight:700;margin:56px 0 16px;color:var(--soft)}
 .reels{grid-template-columns:repeat(4,1fr)!important}
-.reels .reel::after{display:none}
+.reels .reel::after{display:block;background:linear-gradient(transparent 55%,rgba(0,0,0,.82))}
 .nurt>.btn{margin-top:28px}
 .pill a{min-height:44px;display:flex;align-items:center}
 .manifesto{padding-top:20vh;padding-bottom:6vh}
@@ -205,6 +205,32 @@ footer .row,footer .row a{color:#e2d2c2}
 }
 @media(min-width:600px) and (max-width:900px){.phone{height:min(52svh,520px)!important}}
 @media(prefers-reduced-motion:reduce){.card,.screen img,.fade,.win{transition:none!important}}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(248,238,226,.6)}.btn.ghost:hover{background:rgba(248,238,226,.1)}
+
+/* design QC */
+main{padding-bottom:110px}
+.top.solid{background:linear-gradient(rgba(11,7,6,.9),rgba(11,7,6,0));backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}
+.hero-type{left:max(28px,calc(50% - 592px))!important}
+.top{padding-left:max(28px,calc(50% - 592px));padding-right:max(28px,calc(50% - 592px))}
+.apps .stick{max-width:1240px}
+.app-copy p{max-width:32ch}
+.bigorb{position:absolute;left:50%;top:44%;width:min(30vw,420px);aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(circle at 34% 28%,#fff3e0 0%,#ffc27a 14%,var(--amber) 32%,var(--coral) 62%,#8a2410 88%);box-shadow:inset -26px -34px 60px rgba(90,20,5,.55),inset 10px 12px 30px rgba(255,240,220,.35),0 60px 140px rgba(255,100,50,.35);filter:saturate(1.08)}
+.screen img.contain{object-fit:cover;object-position:center top}
+.screen{background:#0c0908}
+.allapps{position:absolute;right:28px;bottom:9vh;font-size:15px;color:var(--ink);text-decoration:none;border-bottom:1px solid rgba(248,238,226,.5)}
+.counter{bottom:9vh}
+.people .grid h2{position:sticky;top:120px;font-size:clamp(48px,7vw,112px)!important}
+.manifesto{padding-top:14vh}
+.reels .reel span{position:absolute;z-index:1;left:12px;right:12px;bottom:12px;font-weight:700;font-size:15px;line-height:1.2;color:#fff}
+.dock{padding:6px 4px!important}
+@media(max-width:900px){
+ .pill{bottom:14px;padding:5px 6px 5px 5px}.pill .ball{width:26px;height:26px}.pill a{min-height:40px;padding:6px 12px;font-size:14px}
+ .bigorb{width:44vw}
+ .stage{top:12vh!important}
+ .allapps{position:static;order:4;margin-top:4px}
+ .people .grid h2{position:static}
+ .top.solid{padding-top:10px;padding-bottom:18px}
+}
 </style>
 </head>
 <body>
@@ -215,21 +241,21 @@ footer .row,footer .row a{color:#e2d2c2}
 
 <main id="top">
 <section class="hero" data-scene="0">
- <div class="stage" id="stage" aria-hidden="true"><div class="card" style="--i:-2;--a:2"><img src="img/apps/kakeibo.jpg" alt=""></div><div class="card" style="--i:-1;--a:1"><img src="img/a/DYa-MPeMxN0.jpg" alt=""></div><div class="card" style="--i:0;--a:0"><img src="img/apps/voicevault.jpg" alt=""></div><div class="card" style="--i:1;--a:1"><img src="img/a/DYisdRJMqNF.jpg" alt=""></div><div class="card" style="--i:2;--a:2"><img src="img/apps/egg.jpg" alt=""></div></div>
+ <div class="stage" id="stage" aria-hidden="true"><div class="bigorb"></div><div class="card" style="--i:-2;--a:2"><img src="img/apps/kakeibo.jpg" alt=""></div><div class="card" style="--i:-1;--a:1"><img src="img/a/DYa-MPeMxN0.jpg" alt=""></div><div class="card" style="--i:0;--a:0"><img src="img/apps/voicevault.jpg" alt=""></div><div class="card" style="--i:1;--a:1"><img src="img/a/DYisdRJMqNF.jpg" alt=""></div><div class="card" style="--i:2;--a:2"><img src="img/apps/egg.jpg" alt=""></div></div>
  <div class="hero-type">
-  <h1><span>We build the</span><span>honest version.</span></h1>
-  <p>Kan Canada is the company behind Azai's apps and Nurtured by Aanchal. Two brands, one rule.</p>
+  <h1><span>Two brands that</span><span>say what they are.</span></h1>
+  <p>Kan Canada Trading Corp. runs Azai Corp, an app studio, and Nurtured by Aanchal, a video series for working moms.</p>
  </div>
 </section>
 
 <section class="manifesto wrap" data-scene="0">
- <p id="mf">Most apps are built to keep you hooked. Most creators sell a life nobody lives. Our rule: no hooks, no filter.</p>
+ <p id="mf">Plenty of apps hide what they cost and what they collect. Plenty of content shows a life that isn't real. We do neither.</p>
 </section>
 
 <section class="chapter wrap az" id="azai" data-scene="2">
  <p class="tag">Azai Corp</p>
- <h2>Apps that do one job, then leave you alone.</h2>
- <p class="sub">Nine apps, all live on Google Play. No dark patterns, no upsell loops, no data we don't need.</p>
+ <h2>Apps we use ourselves.</h2>
+ <p class="sub">Nine apps on Google Play, built by Azai Corp. No dark patterns, no upsell loops, no data we don't need. Where an app shows ads, its listing says so.</p>
 </section>
 
 <section class="apps" id="apps" data-scene="2" style="height:calc(9 * 70svh + 100svh)">
@@ -238,45 +264,48 @@ footer .row,footer .row a{color:#e2d2c2}
   <div class="phone" id="phone"><div class="screen" id="screen"></div></div>
   <div class="dock" id="dock" role="tablist" aria-label="Azai apps"></div>
   <div class="counter" id="ct"></div>
+  <a class="allapps" href="https://azai.ca">See every app at azai.ca</a>
  </div>
 </section>
-<div class="wrap azai-foot"><a class="btn" href="https://azai.ca">See every app at azai.ca</a></div>
+
 
 <section class="chapter wrap" id="nurtured" data-scene="1">
  <p class="tag">Nurtured by Aanchal</p>
- <h2>Motherhood, without the filter.</h2>
- <p class="sub">Short videos where Aanchal Bathija says out loud what working moms in their 30s are thinking: the guilt, the in-laws, marriage, getting their health back.</p>
+ <h2>Motherhood as it actually goes.</h2>
+ <p class="sub">Short videos on Instagram and YouTube where Aanchal Bathija speaks up for women in their 30s: real motherhood, a mom's own health, the working-mom juggle and South Asian family pressure.</p>
 </section>
 
 <section class="wrap nurt" data-scene="1">
+ <h3 class="more" style="margin-top:0">What people watched</h3>
  <div class="wins3">
-  <a class="win" href="https://youtube.com/shorts/3g9X436Gblg"><b>174K</b><span>views</span><em>"Real empowerment isn't about competing with men"</em><i>Watch</i></a>
-  <a class="win" href="https://www.instagram.com/reel/Df552Dis-Bo/"><b>139K</b><span>views</span><em>"Log kya kahenge"</em><i>Watch</i></a>
-  <a class="win" href="https://www.instagram.com/reel/DfyLe-Rslii/"><b>62K</b><span>views</span><em>"Is marriage really patriarchal?"</em><i>Watch</i></a>
+  <a class="win" href="https://youtube.com/shorts/3g9X436Gblg"><b>174K</b><span>views</span><em>“Real empowerment”</em><i>Watch</i></a>
+  <a class="win" href="https://www.instagram.com/reel/Df552Dis-Bo/"><b>139K</b><span>views</span><em>“Log kya kahenge” (“What will people say?”)</em><i>Watch</i></a>
+  <a class="win" href="https://www.instagram.com/reel/DfyLe-Rslii/"><b>62K</b><span>views</span><em>“Is marriage really patriarchal?”</em><i>Watch</i></a>
  </div>
- <p class="paid">Brands pay for that trust. <a href="https://www.instagram.com/reel/DahF_vBMJ8L/">Avee Health</a> ran her video as a paid ad, and <a href="https://youtube.com/shorts/eVKeSiIo-pg">Sprout Moms</a> and <a href="https://www.instagram.com/reel/DYlRPyHMDeB/">Upyogaa</a> have paid her to make theirs.</p>
+ <p class="paid">Paid partners: <a href="https://www.instagram.com/reel/DahF_vBMJ8L/">Avee Health</a> ran one of her videos as a paid ad. She has also worked with <a href="https://youtube.com/shorts/eVKeSiIo-pg">Sprout Moms</a> and <a href="https://www.instagram.com/reel/DYlRPyHMDeB/">Upyogaa</a>.</p>
  <h3 class="more">More of her videos</h3>
  <div class="reels">
-  <a class="reel" href="https://www.instagram.com/reel/DYisdRJMqNF/"><img src="img/a/DYisdRJMqNF.jpg" alt="Reel: A postpartum woman needs her mother" loading="lazy"></a>
-  <a class="reel" href="https://www.instagram.com/reel/DYa-MPeMxN0/"><img src="img/a/DYa-MPeMxN0.jpg" alt="Reel: Everyone saw the baby, nobody saw the mom" loading="lazy"></a>
-  <a class="reel" href="https://www.instagram.com/reel/DV6TkXEDF7R/"><img src="img/a/DV6TkXEDF7R.jpg" alt="Reel: That one good day a month" loading="lazy"></a>
-  <a class="reel" href="https://www.instagram.com/reel/DevO3AysJOF/"><img src="img/a/DevO3AysJOF.jpg" alt="Reel: Our mothers fought for stability" loading="lazy"></a>
+  <a class="reel" href="https://www.instagram.com/reel/DM0tD93oZg2/"><img src="img/a/DM0tD93oZg2.jpg" alt="" loading="lazy"><span>Welcome to Nurtured by Aanchal</span></a>
+  <a class="reel" href="https://www.instagram.com/reel/DYisdRJMqNF/"><img src="img/a/DYisdRJMqNF.jpg" alt="" loading="lazy"><span>A postpartum woman needs her mother</span></a>
+  <a class="reel" href="https://www.instagram.com/reel/DYa-MPeMxN0/"><img src="img/a/DYa-MPeMxN0.jpg" alt="" loading="lazy"><span>Everyone saw the baby. Nobody saw the mom.</span></a>
+  <a class="reel" href="https://www.instagram.com/reel/DV6TkXEDF7R/"><img src="img/a/DV6TkXEDF7R.jpg" alt="" loading="lazy"><span>That one good day a month</span></a>
+  
  </div>
  <a class="btn" href="https://nurturedbyaanchal.com">Visit nurturedbyaanchal.com</a>
 </section>
 
 <section class="people" id="people" data-scene="3"><div class="wrap grid">
- <h2>Two people.<br>Both brands.</h2>
+ <h2>Who runs it</h2>
  <div class="duo">
-  <div class="person"><h3>Anuj Soni</h3><div class="role">Director</div><p>Builds Azai's apps and runs growth for both brands. Background in marketing, sales and product.</p><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div>
-  <div class="person"><h3>Aanchal Bathija</h3><div class="role">Director</div><p>The voice of Nurtured by Aanchal. Creates all of its videos.</p><a href="mailto:aanchal@kancanada.com">aanchal@kancanada.com</a></div>
+  <div class="person"><h3>Anuj Soni</h3><div class="role">Director</div><p>Builds Azai Corp's apps and runs growth and outreach for both brands. Background in marketing, sales and product.</p><a href="mailto:asoni@kancanada.com">asoni@kancanada.com</a></div>
+  <div class="person"><h3>Aanchal Bathija</h3><div class="role">Director</div><p>Creator of Nurtured by Aanchal. Makes its videos.</p><a href="mailto:aanchal@kancanada.com">aanchal@kancanada.com</a></div>
  </div>
 </div></section>
 
 <section class="cta wrap" data-scene="0">
- <h2>Writing a story, or want to build with us?</h2>
- <p>If you cover honest software or real motherhood, or you want to work on what we make, write to us.</p>
- <a class="btn" href="mailto:asoni@kancanada.com">Email Anuj</a>
+ <h2>Press and partnerships</h2>
+ <p>Journalists: we're happy to talk about running an app studio and a creator brand from one small company. Brands: Aanchal takes on paid partnerships.</p>
+ <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:26px"><a class="btn" style="margin-top:0" href="mailto:asoni@kancanada.com">Press: email Anuj</a><a class="btn ghost" style="margin-top:0" href="mailto:aanchal@kancanada.com">Partnerships: email Aanchal</a></div>
 </section>
 </main>
 
@@ -291,7 +320,7 @@ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const P='https://play.google.com/store/apps/details?id=';
 const APPS=[
  ['voicevault','Meeting notes','VoiceVault','Every meeting, written up. Transcripts, summaries and to-dos, right on your phone. No account, no cloud.','Pay once or yearly',P+'com.azai.voicevault','255,80,70'],
- ['oracle','Investing','Oracle','Know what a stock is worth before you buy. AI plus discounted earnings models, for 200+ stocks and ETFs.','Free on Android',P+'com.azai.valueinvestor','230,180,110'],
+ ['oracle','Investing','Oracle','Stock valuation estimates from earnings models, for 200+ stocks and ETFs.','Free on Android',P+'com.azai.valueinvestor','230,180,110'],
  ['focus','Study timer','Flip to Focus','The study timer that starts when you flip your phone face down. Pick it up and the clock stops.','No ads, no account. Pay once',P+'com.kancanada.fliptofocus','90,200,150'],
  ['daily','Daily ritual','Daily Oracle','A tarot card, a Stoic line and the real moon phase, every day. Classic 1909 deck, offline moon data.','Free, no account',P+'com.kancanada.dailyoracle','200,160,90'],
  ['kakeibo','Budgeting','Kakeibo Ledger','The Japanese kakeibo budget method as a private journal. Plan, write, reflect.','No internet permission, no ads. Pay once',P+'com.kancanada.kakeibo','240,150,120'],
@@ -311,7 +340,7 @@ let cur=-1;
 function showApp(i){
  if(i===cur)return;cur=i;const a=APPS[i];
  [...screen.children].forEach((im,k)=>im.classList.toggle('on',k===i));
- [...dock.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
+ [...dock.children].forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});const ab=dock.children[i];if(dock.scrollWidth>dock.clientWidth)dock.scrollTo({left:ab.offsetLeft-dock.clientWidth/2+ab.offsetWidth/2,behavior:still?'auto':'smooth'});
  phone.style.setProperty('--glow',`rgba(${a[6]},.38)`);
  appTint=a[6].split(',').map(v=>v/255);
  ac.classList.add('out');
@@ -340,7 +369,7 @@ addEventListener('scroll',()=>{onScroll();topbar.classList.toggle('solid',scroll
 addEventListener('pointermove',e=>{mouse.tx=e.clientX/innerWidth;mouse.ty=e.clientY/innerHeight;mouse.act=true});
 const cv=document.getElementById('scene'),gl=cv.getContext('webgl',{antialias:false});
 const D=Math.min(devicePixelRatio||1,1.5);
-const PAL=[[[1,.69,.29],[1,.42,.27]],[[1,.74,.34],[1,.84,.58]],[[1,.42,.27],[.9,.28,.32]],[[1,.62,.32],[1,.46,.3]]];
+const PAL=[[[1,.55,.2],[1,.32,.22]],[[1,.62,.22],[1,.45,.25]],[[1,.36,.24],[.9,.22,.28]],[[1,.5,.22],[1,.34,.24]]];
 function col(i){let c=[0,0,0];for(let s=0;s<4;s++)for(let k=0;k<3;k++)c[k]+=PAL[s][i][k]*mix[s];return c}
 let draw;
 if(gl){
@@ -350,19 +379,19 @@ if(gl){
  void main(){vec2 uv=gl_FragCoord.xy/r.y;float ar=r.x/r.y;vec2 mm=vec2(m.x*ar,1.-m.y);float k=sc*.0005;
  vec2 a=vec2(ar*(.26+.08*sin(t*.21+k)),.6+.12*cos(t*.17+k*1.3));vec2 b=vec2(ar*(.76+.07*cos(t*.19-k)),.34+.1*sin(t*.23+k));
  a+=(mm-a)*.07;b+=(mm-b)*.05;vec2 o=vec2(ar*.5+.28*sin(t*.11+k),.5+.2*cos(t*.13));float occ=smoothstep(.04,.24,length(uv-o));
- vec3 c=(ca*orb(uv,a,.23)+cb*orb(uv,b,.2))*mix(.5,1.,occ)+cc*orb(uv,mm,.1)*.95;
- vec2 d=uv-mm;float rays=pow(.5+.5*sin(atan(d.y,d.x)*9.+t*.4),6.)*.035/(length(d)+.25);c+=cc*rays;
- c=c/(1.+c*.85);vec3 bg=vec3(.078,.055,.043);c=bg+c*.9;c*=1.-.35*pow(length(gl_FragCoord.xy/r-.5)*1.3,2.);c+=(h(gl_FragCoord.xy+t)-.5)/255.;gl_FragColor=vec4(c,1.);}`;
+ vec3 c=(ca*orb(uv,a,.23)+cb*orb(uv,b,.2))*mix(.35,.85,occ)+cc*orb(uv,mm,.09)*.7;
+ 
+ c=c/(1.+c*.85);vec3 bg=vec3(.043,.027,.024);c=bg+c*.85;c*=1.-.35*pow(length(gl_FragCoord.xy/r-.5)*1.3,2.);c+=(h(gl_FragCoord.xy+t)-.5)/255.;gl_FragColor=vec4(c,1.);}`;
  const sh=(tp,s)=>{const o=gl.createShader(tp);gl.shaderSource(o,s);gl.compileShader(o);return o};
  const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr);
  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);gl.enableVertexAttribArray(0);gl.vertexAttribPointer(0,2,gl.FLOAT,false,0,0);
  const U=n=>gl.getUniformLocation(pr,n),ur=U('r'),ut=U('t'),um=U('m'),ua=U('ca'),ub=U('cb'),uc=U('cc'),us=U('sc');
  const size=()=>{cv.width=innerWidth*D;cv.height=innerHeight*D;gl.viewport(0,0,cv.width,cv.height)};size();addEventListener('resize',size);
  draw=t=>{let ca=col(0),cb=col(1);if(tmix[2])cb=cb.map((v,i)=>v*.5+appTint[i]*.5);
-  gl.uniform2f(ur,cv.width,cv.height);gl.uniform1f(ut,t);gl.uniform2f(um,mouse.x,mouse.y);gl.uniform1f(us,scrollY);gl.uniform3fv(ua,ca);gl.uniform3fv(ub,cb);gl.uniform3fv(uc,[1,.88,.72]);gl.drawArrays(gl.TRIANGLES,0,3)};
+  gl.uniform2f(ur,cv.width,cv.height);gl.uniform1f(ut,t);gl.uniform2f(um,mouse.x,mouse.y);gl.uniform1f(us,scrollY);gl.uniform3fv(ua,ca);gl.uniform3fv(ub,cb);gl.uniform3fv(uc,[1,.6,.35]);gl.drawArrays(gl.TRIANGLES,0,3)};
 }else{
  const x=cv.getContext('2d');const size=()=>{cv.width=innerWidth;cv.height=innerHeight};size();addEventListener('resize',size);
- draw=t=>{x.globalCompositeOperation='source-over';x.fillStyle='#140e0b';x.fillRect(0,0,cv.width,cv.height);x.globalCompositeOperation='lighter';
+ draw=t=>{x.globalCompositeOperation='source-over';x.fillStyle='#0b0706';x.fillRect(0,0,cv.width,cv.height);x.globalCompositeOperation='lighter';
   [[.28+Math.sin(t*.2)*.06,.4,col(0)],[.72,.6+Math.cos(t*.2)*.06,col(1)],[mouse.x,mouse.y,[1,.88,.72]]].forEach(([px,py,c])=>{c=c.map(v=>v*255|0);const g=x.createRadialGradient(px*cv.width,py*cv.height,0,px*cv.width,py*cv.height,Math.max(cv.width,cv.height)*.42);g.addColorStop(0,`rgba(${c},.4)`);g.addColorStop(1,`rgba(${c},0)`);x.fillStyle=g;x.fillRect(0,0,cv.width,cv.height)})};
 }
 function frame(now){
